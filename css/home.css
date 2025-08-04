@@ -1,0 +1,37 @@
+body{
+    background-color: #24353F;
+    height: 100vh;
+    position: relative;
+}
+button{
+    background-color: transparent;
+    border: 1px solid #FFC107;
+    padding: 10px;
+    border-radius: 5px;
+}
+a{
+    text-decoration: none;
+    color: rgba(128, 128, 128, 0.581);
+}
+nav{
+    padding-block: 15px;
+    box-shadow: 2px 4px 40px black;
+}
+h4{
+    color: white;
+}
+section{
+   position:absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50% , -50%);
+   padding: 30px;
+   background-color: #24353F;
+   box-shadow: 2px 4px 40px black;
+   width: 50%;
+   text-align: center;
+   color: #17A2B8;
+}
+button:hover{
+    background-color: #FFC107;
+}

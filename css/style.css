@@ -1,0 +1,51 @@
+body{
+    background-color: #24353F;
+    height: 100vh;
+}
+section{
+    background-color: #24353F;
+    box-shadow: 2px 4px 40px  black;
+    width: 50%;
+    margin: auto;
+    margin-top: 60px;
+}
+.content{
+    padding: 40px;
+    text-align: center;
+}
+h1{
+    color: #17A2B8;
+}
+input{
+    margin-block: 10px;
+    padding: 10px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+#home{
+    margin-block: 10px;
+    padding: 10px;
+    background-color: transparent;
+    border: 1px solid #17A2B8;
+    border-radius: 5px;
+    color: #17A2B8;
+    display: block;
+}
+p{
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: white;
+    
+}
+
+#link:hover{
+    text-decoration: underline;
+
+}
+#home:hover{
+    background-color: #17A2B8;
+    color: white;
+}

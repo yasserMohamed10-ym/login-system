@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/accont.css">
+  </head>
+  <body>
+    <section>
+      <div class="content">
+        <h1>Smart Login System</h1>
+        <input
+          type="text"
+          placeholder="Enter your name"
+          name="user-email"
+          id="nameUser"
+          class="w-100"
+        />
+        <input
+          type="text"
+          placeholder="Enter Email"
+          name="user-email"
+          id="emailUser"
+          class="w-100"
+        />
+        <input
+          type="password"
+          placeholder="Enter Password"
+          name="user-pass"
+          id="passwordUser"
+          class="w-100"
+        />
+        <p class="text-danger text-center d-none" id="success">success</p>
+        <p  id="reqINp" class="text-danger text-center d-none">All inputs is required or invaid input</p>
+        <button type="submit" class="w-100 text-center" id="signUp" >Sign Up</button>
+        <p>You have an account? <a href="index.html">Signin</a></p>
+      </div>
+    </section> 
+
+
+    <script src="js/account.js"></script>
+  </body>
+</html>
